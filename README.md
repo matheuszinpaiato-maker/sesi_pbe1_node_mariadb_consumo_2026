@@ -31,8 +31,8 @@ Excluir
 <img src="https://github.com/matheuszinpaiato-maker/sesi_pbe1_node_mariadb_consumo_2026/blob/main/docs/consumo/excluir.png">
 Alterar
 <img src="https://github.com/matheuszinpaiato-maker/sesi_pbe1_node_mariadb_consumo_2026/blob/main/docs/consumo/alterar.png">
-Resumo
-<img src="">
+Media
+<img src="https://github.com/matheuszinpaiato-maker/sesi_pbe1_node_mariadb_consumo_2026/blob/main/docs/consumo/media.png">
 # Usuario
 Listar
 <img src="https://github.com/matheuszinpaiato-maker/sesi_pbe1_node_mariadb_consumo_2026/blob/main/docs/usuario/listar.png">
