@@ -13,5 +13,6 @@ router.get('/consumo', consumoController.listar);
 router.post('/consumo', consumoController.criar);
 router.put('/consumo/:id', consumoController.atualizar);
 router.delete('/consumo/:id', consumoController.deletar);
+router.get('/media', consumoController.media);
 
 module.exports = router;

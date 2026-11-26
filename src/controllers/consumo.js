@@ -46,4 +46,18 @@ const deletar = async (req, res) => {
   }
 };
 
-module.exports = { listar, criar, atualizar, deletar };
+const media = async (req, res) => {
+  try {
+    const [mediaRows] = await db.query(
+      'SELECT AVG(consumoKwh) AS Media FROM consumo'
+    );
+    const [eventos] = await db.query('SELECT * FROM consumo');
+
+    res.json({ media: mediaRows, eventos });
+  } catch (error) {
+    console.error(error);
+    res.status(500).json({ success: false, error: error.message });
+  }
+};
+
+module.exports = { listar, criar, atualizar, deletar, media };
